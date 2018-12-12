@@ -1,1 +1,1 @@
-Welcome to the aep_test wiki!
+Welcome to the wiki!
